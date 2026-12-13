@@ -1,0 +1,183 @@
+/* Add your CSS here to style your halloween page */
+
+body {
+    background-color: #120d1c;
+    color: #f5e6cc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1,
+h2,
+h3 {
+    color: #ff7518;
+    text-align: center;
+    text-shadow: 0 0 10px #ff4500;
+}
+
+
+p {
+    line-height: 1.7;
+}
+
+
+a {
+    color: #ffb347;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #ff7518;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 117, 24, 0.35);
+    display:flex;
+}
+
+
+img:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+
+
+::selection {
+    background-color: #ff7518;
+    color: #120d1c;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0 auto;
+    padding: 0;
+    width: 220px;
+    background-color: #241532;
+    border: 2px solid #ff7518;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+nav ul li {
+    color: #ffb347;
+    padding: 14px 20px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    border-bottom: 1px solid #49334f;
+}
+
+nav ul li:hover {
+    background-color: #ff7518;
+    color: #1a1025;
+    cursor: pointer;
+}
+
+nav ul li:last-child {
+    border-bottom: none;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 220px;
+    background-color: #241532;
+    border: 2px solid #ff7518;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+nav ul li {
+    color: #ffb347;
+    padding: 14px 20px;
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 1px solid #49334f;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li:hover {
+    background-color: #ff7518;
+    color: #120d1c;
+    cursor: pointer;
+}
+
+nav ul li:last-child {
+    border-bottom: none;
+}
+
+main > img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+main {
+    position: relative;
+}
+
+main > img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+}
+
+header {
+    position: relative;
+    z-index: 2;
+}
+
+header nav {
+    position: absolute;
+    top: 180px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 220px;
+    background-color: rgba(36, 21, 50, 0.88);
+    border: 2px solid #ff7518;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+nav ul li {
+    color: #ffb347;
+    padding: 14px 20px;
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 1px solid #49334f;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li:hover {
+    background-color: #ff7518;
+    color: #120d1c;
+    cursor: pointer;
+}
+
+nav ul li:last-child {
+    border-bottom: none;
+}
+
